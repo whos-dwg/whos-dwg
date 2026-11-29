@@ -48,19 +48,21 @@ Review layer content, approve mappings, and save a verified drawing copy against
 
 ## CAD Utilities
 
-### [CadLISP Collection](https://github.com/whos-dwg/CadLISP-Index)
+### [CadLISP](https://github.com/whos-dwg/CadLISP)
 
-22 independent AutoLISP tools and 25 public commands for everyday drafting tasks.
+22 Windows AutoLISP tools with 25 public commands. Install the bundle or load any tool individually with APPLOAD.
 
-**22 個獨立工具、25 個公開指令**，涵蓋尺寸註解、幾何處理、配置圖層、屬性編號與匯入詳圖。各工具分開維護，可依需求下載及載入。
+**22 支 Windows AutoCAD 工具、25 個公開指令**，可整套安裝或單獨載入。
 
-| 工具 | 用途 |
-| --- | --- |
-| [LayerDirector](https://github.com/whos-dwg/CadLISP-LayerDirector) | 依命令自動分層 |
-| [EQNUM](https://github.com/whos-dwg/CadLISP-EQNUM) | 尺寸等分文字 |
-| [LOFTLINES](https://github.com/whos-dwg/CadLISP-LOFTLINES) | 兩曲線間插值 |
+| 分類 | 工具數 | 功能範例 |
+| --- | ---: | --- |
+| [尺寸與註解](https://github.com/whos-dwg/CadLISP#尺寸與註解) | 7 | 標高標記、尺寸等分、連續引線 |
+| [幾何處理](https://github.com/whos-dwg/CadLISP#幾何處理) | 8 | 曲線插值、切割、聚合線簡化 |
+| [配置與圖層](https://github.com/whos-dwg/CadLISP#配置與圖層) | 3 | 依命令分層、跨視埠註解、配置編號 |
+| [屬性與編號](https://github.com/whos-dwg/CadLISP#屬性與編號) | 2 | 屬性尾碼遞增、視埠比例寫入與檢核 |
+| [匯入與詳圖](https://github.com/whos-dwg/CadLISP#匯入與詳圖) | 2 | PDF 匯入、放大圖框與索引 |
 
-實機回歸尚待完成；部分工具有已知原碼問題，使用前請查看[驗證狀態與已知問題](https://github.com/whos-dwg/CadLISP-Index)。 / AutoCAD regression testing is pending; check each tool’s known issues.
+繁中 AutoCAD 2026 Core Console 通過 44 項回歸檢查，部分操作也已在桌面版驗證。[驗證範圍](https://github.com/whos-dwg/CadLISP#驗證與維護)
 
 ## In Development
 
