@@ -42,9 +42,9 @@ Review layer content, approve mappings, and save a verified drawing copy against
 
 從文字、圖塊與幾何證據判讀圖層，人工確認後另存並重開驗證；實測範圍與可選 DWS 匯出見專案文件。
 
-**Preview · AutoCAD 2026 / DXF**
+**v1.0.0-preview.5 · AutoCAD 2026 / DXF**
 
-[Repository](https://github.com/whos-dwg/LayerLab) · [Download](https://github.com/whos-dwg/LayerLab/releases/tag/v1.0.0-preview.4) · [User guide](https://github.com/whos-dwg/LayerLab/blob/main/src/dwg-layer-standardizer/README.zh-TW.md) · [Validation scope](https://github.com/whos-dwg/LayerLab/blob/main/docs/VALIDATION.md)
+[Repository](https://github.com/whos-dwg/LayerLab) · [Download](https://github.com/whos-dwg/LayerLab/releases/tag/v1.0.0-preview.5) · [User guide](https://github.com/whos-dwg/LayerLab/blob/main/src/dwg-layer-standardizer/README.zh-TW.md) · [Validation scope](https://github.com/whos-dwg/LayerLab/blob/main/docs/VALIDATION.md)
 
 ## CAD Utilities
 
